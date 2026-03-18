@@ -38,3 +38,9 @@ Pure topological arbitrage faces the dimensional strike of Black Swan events, wh
 - [ ] Establish data ingestion pipelines (WebSockets/REST)
 - [ ] Build the dynamic Adaptive Grid class
 - [ ] Implement isolated KillSwitch process
+
+## 📬 Contact & Collaboration
+I am currently building this system and exploring the intersection of quantitative finance, physical modeling, and software engineering. If you are interested in discussing system architecture, statistical arbitrage, or want to contribute to Project Laplace, feel free to reach out!
+
+* **Email:** chenxianzy [at] [gmail] [dot] [com] 
+  
